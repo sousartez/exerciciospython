@@ -1,0 +1,5 @@
+a = input('digite algo: ')
+print(type(a))
+print('está em maiúsculo?', a.isupper())
+print('é numero?', a.isnumeric())
+print('é alfabetico?', a.isalpha())
